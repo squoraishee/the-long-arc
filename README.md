@@ -1,6 +1,6 @@
 # The Long Arc
 
-[**Play The Long Arc on GitHub Pages**](https://squoraishee.github.io/the-long-arc/)
+[**Play The Long Arc**](https://www.shafikquoraishee.com/games/the-long-arc/) · [Games by Shafik Quoraishee](https://www.shafikquoraishee.com/games/)
 
 Walk from ancient Alexandria to the discovery of DNA’s structure. Explore six galleries, try each experiment and collect the field notes. Use a browser with WebGL 2 enabled.
 
@@ -30,7 +30,7 @@ Explore the work of Eratosthenes in Alexandria, Ibn al-Haytham in Cairo, Galileo
 
 ## Development
 
-The editable project uses Three.js and esbuild. Run `npm ci` and `npm run build` to rebuild the GitHub Pages entry point in `docs/index.html` and generate **The Long Arc.html** for offline play. GitHub Pages serves the `docs` folder from `main`. Only the compact game soundtrack is required in `docs/score.mp3`. The standalone build embeds it.
+The editable project uses Three.js and esbuild. Run `npm ci` and `npm run build` to rebuild the GitHub Pages entry point in `docs/index.html` and generate **The Long Arc.html** for offline play. For a portfolio release, copy `docs/index.html` and `docs/score.mp3` into `games/the-long-arc/` in the portfolio repository, keeping the cover image there. GitHub Pages also serves the `docs` folder from `main` at the [original address](https://squoraishee.github.io/the-long-arc/). Only the compact game soundtrack is required in `docs/score.mp3`. The standalone build embeds it.
 
 The renderer generates the landscape, geometry, textures, animation and lighting at runtime and disposes of the previous gallery on every transition. The Three.js license is embedded in the HTML.
 

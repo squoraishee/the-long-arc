@@ -145,6 +145,10 @@ function menu(){
  button(document.fullscreenElement?'Exit fullscreen':'Fullscreen',async()=>{
   try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen();closeSheet()}catch{closeSheet();message('Fullscreen unavailable in this browser.')}
  },'choice')
+ const games=document.createElement('a')
+ games.href=location.pathname==='/games/the-long-arc/'?'../':'https://www.shafikquoraishee.com/games/'
+ games.textContent='Games by Shafik Quoraishee'
+ games.style.cssText='display:block;margin-top:18px'
  button('About',()=>{
   panel('The museum','About this walk','<p>The Long Arc is an imagined museum. Its terraces, enlarged instruments and diagrams are artistic interpretations. The dates locate the discoveries in time. The sculptures, diagrams and distances are illustrative.</p><p>Each journal entry links to a historical source. Your progress stays in this browser when local storage is available.</p><p class="subtle">Built with Three.js. The original score, The Cartographer’s Light, was generated with Sound. Scenery, characters and ambient effects are generated on your device.</p>')
   button('Back to menu',menu)
@@ -154,6 +158,7 @@ function menu(){
   },'choice')
  },'choice')
  button('Resume walk',closeSheet)
+ inner.append(games)
 }
 $('journal').onclick=journal;$('menuBtn').onclick=menu;$('dismiss').onclick=closeSheet
 function speaker(){
