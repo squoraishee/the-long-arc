@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>The Long Arc · A walk through the history of science</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!--license--><style>/*styles*/</style>
+<body>
+<svg width="0" height="0" style="position:absolute" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14M5 9q2-.6 4 .3M5 12q2-.6 4 .3M15 9.3q2-.9 4-.3M15 12.3q2-.9 4-.3"/></symbol>
+<symbol id="audio" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 8a6 6 0 010 8M19 5a10 10 0 010 14"/></symbol>
+<symbol id="mute" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 10l5 5m0-5-5 5"/></symbol>
+<symbol id="menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19L19 5"/></symbol>
+<symbol id="star" viewBox="0 0 48 48"><circle cx="24" cy="24" r="14"/><path d="M24 1l4.5 17L47 24l-18.5 5L24 47l-5-18-18-5 18-6ZM10 10l9 5m10 0 9-5m-8 23 8 5m-28 0 8-5" /><path d="m24 17 5 7-5 7-5-7Z" fill="currentColor"/></symbol>
+</defs></svg>
+<canvas id="view" aria-label="Walk through the museum with WASD or click the ground. Drag to look around."></canvas>
+<div id="hud">
+<div id="era"><div class="kicker" id="date"></div><div id="place"></div><div class="tracery"></div></div>
+<div id="compass" aria-hidden="true"><div id="ticks"></div><i></i></div>
+<nav><button id="journal" title="Field journal (J)"><svg><use href="#book"/></svg><span>Journal</span></button>
+<button id="sound" aria-label="Mute sound" title="Mute sound"><svg><use href="#audio"/></svg></button>
+<button id="menuBtn" aria-label="Menu and controls" title="Menu and controls (Esc)"><svg><use href="#menu"/></svg></button></nav>
+<button id="mark" aria-label="Walk to exhibit"><span></span></button>
+<button id="extra" class="circle" aria-label="Walk to field note"><svg><use href="#book"/></svg></button>
+<button id="quest" title="Walk to your destination"><svg><use href="#star"/></svg><div><div id="title"></div><div id="task"></div></div></button>
+<div id="controls"><span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> Move</span><span><svg viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="7"/><path d="M12 6v4"/></svg> Drag to look</span><span><kbd>E</kbd> Interact</span></div>
+<button id="use"><kbd>E</kbd> <span></span></button>
+<div id="joystick"><div></div></div>
+<div id="toast" role="status"></div>
+</div>
+<dialog id="sheet"><button id="dismiss" aria-label="Close"><svg><use href="#close"/></svg></button><div id="inner"></div></dialog>
+<div id="fade"><svg><use href="#star"/></svg><span>The Long Arc</span><small>A walk through the history of science</small></div>
+<script>/*game*/</script></body></html>
